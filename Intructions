@@ -1,0 +1,9 @@
+- Title - Rock or Mine prediction using sonar in a Submarine.
+- Steps Included in it -
+1. Sonar Data.
+2. Data Pre Processing.
+3. Train Test Split.
+4. Logistic Regression. 
+- Output - Trained logistic regression model which can predict if the new data provided is a rock or a metal bomb.
+- Data set - It contains total of 208 entries and in the last column has entries as R and M which represents rock and metal. Data is obtained in a Laboratory setup where data is collected using samples of rock and metal cylinders.
+- We will be using Google Colab for the following Project.
